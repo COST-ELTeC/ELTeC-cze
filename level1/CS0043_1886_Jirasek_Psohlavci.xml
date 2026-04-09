@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Psohlavci (vydání ELTeC)</title>
-				<author ref="viaf:34469656">Jirásek, Alois (1851-1930)</author>
+				<title ref="wikidata:Q3512070">Psohlavci (vydání ELTeC)</title>
+				<author ref="viaf:34469656 wikidata:Q161368">Jirásek, Alois (1851-1930)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Bitva u Lipan (vydání ELTeC)</title>
-				<author ref="viaf:122054805">Klicpera, Ivan (1845-1881)</author>
+				<title ref="wikidata:Q130712100">Bitva u Lipan (vydání ELTeC)</title>
+				<author ref="viaf:122054805 wikidata:Q25939181">Klicpera, Ivan (1845-1881)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

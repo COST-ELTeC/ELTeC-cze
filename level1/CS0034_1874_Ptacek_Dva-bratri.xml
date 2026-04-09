@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Dva bratři (vydání ELTeC)</title>
-				<author ref="viaf:83874859">Ptáček, Antonín (1842-1882)</author>
+				<title ref="wikidata:Q117273384">Dva bratři (vydání ELTeC)</title>
+				<author ref="viaf:83874859 wikidata:Q95471690">Ptáček, Antonín (1842-1882)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

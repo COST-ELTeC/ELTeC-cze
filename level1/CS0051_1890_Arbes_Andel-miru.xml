@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Anděl míru (vydání ELTeC)</title>
-				<author ref="viaf:54185097">Arbes, Jakub (1840-1914)</author>
+				<title ref="wikidata:Q130711975">Anděl míru (vydání ELTeC)</title>
+				<author ref="viaf:54185097 wikidata:Q175285">Arbes, Jakub (1840-1914)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

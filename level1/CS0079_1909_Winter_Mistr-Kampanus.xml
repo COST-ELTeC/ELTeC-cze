@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Mistr Kampanus (vydání ELTeC)</title>
-				<author ref="viaf:32047458">Winter, Zikmund (1846-1912)</author>
+				<title ref="wikidata:Q12038115">Mistr Kampanus (vydání ELTeC)</title>
+				<author ref="viaf:32047458 wikidata:Q3564902">Winter, Zikmund (1846-1912)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

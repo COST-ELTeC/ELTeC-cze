@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Pohádka máje (vydání ELTeC)</title>
-				<author ref="viaf:22185988">Mrštík, Vilém (1863-1912)</author>
+				<title ref="wikidata:Q12046081">Pohádka máje (vydání ELTeC)</title>
+				<author ref="viaf:22185988 wikidata:Q338689">Mrštík, Vilém (1863-1912)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

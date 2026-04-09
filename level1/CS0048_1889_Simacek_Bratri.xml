@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Bratři (vydání ELTeC)</title>
-				<author ref="viaf:56167367">Šimáček, Matěj Anastasia (1860-1913)</author>
+				<title ref="wikidata:Q130732845">Bratři (vydání ELTeC)</title>
+				<author ref="viaf:56167367 wikidata:Q12036108">Šimáček, Matěj Anastasia (1860-1913)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>
