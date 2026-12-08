@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Jan Maria Plojhar (vydání ELTeC)</title>
-				<author ref="viaf:24621314">Zeyer, Julius (1841-1901)</author>
+				<title ref="wikidata:Q6149441">Jan Maria Plojhar (vydání ELTeC)</title>
+				<author ref="viaf:24621314 wikidata:Q942980">Zeyer, Julius (1841-1901)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

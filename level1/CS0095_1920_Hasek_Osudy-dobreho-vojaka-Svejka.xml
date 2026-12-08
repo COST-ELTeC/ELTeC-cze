@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Osudy dobrého vojáka Švejka za světové války (vydání ELTeC)</title>
-				<author ref="viaf:4931097">Hašek, Jaroslav (1883-1923)</author>
+				<title ref="wikidata:Q208622">Osudy dobrého vojáka Švejka za světové války (vydání ELTeC)</title>
+				<author ref="viaf:4931097 wikidata:Q2754">Hašek, Jaroslav (1883-1923)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

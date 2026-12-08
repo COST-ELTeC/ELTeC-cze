@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Ze světa lesních samot (vydání ELTeC)</title>
-				<author ref="viaf:810251">Klostermann, Karel (1848-1923)</author>
+				<title ref="wikidata:Q8068163">Ze světa lesních samot (vydání ELTeC)</title>
+				<author ref="viaf:810251 wikidata:Q84648">Klostermann, Karel (1848-1923)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

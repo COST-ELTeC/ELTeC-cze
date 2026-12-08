@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Turbina (vydání ELTeC)</title>
-				<author ref="viaf:54187784">Čapek-Chod, Karel Matěj (1860-1927)</author>
+				<title ref="wikidata:Q12059898">Turbina (vydání ELTeC)</title>
+				<author ref="viaf:54187784 wikidata:Q1000005">Čapek-Chod, Karel Matěj (1860-1927)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

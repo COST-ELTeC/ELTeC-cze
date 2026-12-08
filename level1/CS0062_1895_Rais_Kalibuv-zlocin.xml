@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Kalibův zločin (vydání ELTeC)</title>
-				<author ref="viaf:50033731">Rais, Karel Václav (1859-1926)</author>
+				<title ref="wikidata:Q6352523">Kalibův zločin (vydání ELTeC)</title>
+				<author ref="viaf:50033731 wikidata:Q650542">Rais, Karel Václav (1859-1926)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

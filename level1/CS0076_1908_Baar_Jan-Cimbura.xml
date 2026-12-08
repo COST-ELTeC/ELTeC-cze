@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Jan Cimbura (vydání ELTeC)</title>
-				<author ref="viaf:54946709">Baar, Jindřich Šimon (1869-1925)</author>
+				<title ref="wikidata:Q19526343">Jan Cimbura (vydání ELTeC)</title>
+				<author ref="viaf:54946709 wikidata:Q1356321">Baar, Jindřich Šimon (1869-1925)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>

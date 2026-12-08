@@ -7,8 +7,8 @@
 	<teiHeader>
 		<fileDesc>
 			<titleStmt>
-				<title>Pohorská vesnice (vydání ELTeC)</title>
-				<author ref="viaf:56763450">Němcová, Božena (1820-1862)</author>
+				<title ref="wikidata:Q12046051">Pohorská vesnice (vydání ELTeC)</title>
+				<author ref="viaf:56763450 wikidata:Q157970">Němcová, Božena (1820-1862)</author>
 				<respStmt>
 					<resp>editor</resp>
 					<name>Institute of the Czech National Corpus: diachronic section</name>
